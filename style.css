@@ -157,3 +157,17 @@ footer{text-align:center}
   .reveal:not(.visible) h2{letter-spacing:inherit}
 }
 @media(prefers-reduced-motion:reduce){.hero-text>*,.hero-visual{animation:none}.reveal{opacity:1;transform:none;filter:none}}
+/* Red ink background + glass buttons */
+body{background:#131316}
+.fluid{position:fixed;inset:0;width:100vw;height:100vh;display:block;z-index:0;pointer-events:none}
+.fluid-on .cursor-glow{display:none}
+.fluid-static body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60% 45% at 85% 12%,rgba(255,45,45,.22),transparent 70%),radial-gradient(55% 40% at 8% 70%,rgba(255,80,30,.14),transparent 70%),radial-gradient(50% 35% at 70% 95%,rgba(210,15,40,.16),transparent 70%)}
+.btn,.btn.ghost,.lm-trigger.lm-trigger{background:rgba(255,255,255,.07);color:var(--text);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 10px 30px rgba(0,0,0,.25);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%)}
+.btn:hover,.btn.ghost:hover{background:var(--red);border-color:var(--red);color:#fff}
+.btn:not(.ghost){border-color:rgba(255,255,255,.42)}
+.service,.case{background:rgba(20,20,20,.72)}
+@media(max-width:640px){.btn,.btn.ghost,.lm-trigger.lm-trigger{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(255,255,255,.08)}.service,.case{background:rgba(20,20,20,.9)}}
+.fluid-on .hero-text{position:relative}
+.fluid-on .hero-text:before{content:"";position:absolute;inset:-12% -18% -12% -30%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(12,12,14,.72),rgba(12,12,14,.35) 60%,transparent)}
+.fluid-on .hero h1,.fluid-on .hero p{text-shadow:0 2px 3px rgba(0,0,0,.55),0 0 26px rgba(0,0,0,.75)}
+.fluid-on .hero h1 em{color:#ff3b3b}
