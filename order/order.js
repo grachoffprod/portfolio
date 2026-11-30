@@ -52,6 +52,9 @@
       }
     }
 
+    var LABELS = {fixes:'Website fixes',landing:'Landing page',calculator:'Price calculator',bot:'Booking bot',automation:'Automation',ai:'AI assistant',other:'Something else',asap:'As soon as possible',week:'Within a week',month:'Within a month',flexible:'No rush',under100:'Under $100','100-300':'$100–300','300-1000':'$300–1000',over1000:'Over $1000',unsure:'Not sure yet'};
+    function label(v) { return LABELS[v] || v; }
+    function cap(v) { v = String(v || ''); return v.charAt(0).toUpperCase() + v.slice(1); }
     function value(name) {
       var field = form.querySelector('[name="' + name + '"]');
       return field ? field.value : '';
@@ -233,11 +236,11 @@
       }
 
       var payload = {
-        service: value('service'),
-        task: value('task'),
+        service: label(value('service')),
+        task: cap(value('task')),
         examples: value('examples'),
-        deadline: value('deadline'),
-        budget: value('budget'),
+        deadline: label(value('deadline')),
+        budget: label(value('budget')),
         name: value('name'),
         contact_method: method,
         contact: value('contact'),
