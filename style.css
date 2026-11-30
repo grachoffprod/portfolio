@@ -105,3 +105,9 @@ footer{text-align:center}
   .service,.case{flex:0 0 84%;scroll-snap-align:start}
   .swipe-hint{display:block;margin:-6px 0 14px}
 }
+/* Consistent details across languages */
+.case-link .arr{font-style:normal;display:inline-block}
+[dir="rtl"] .demo-btn i,[dir="rtl"] .case-link .arr{transform:scaleX(-1)}
+[dir="rtl"] .service:hover .demo-btn i{transform:scaleX(-1) translateX(3px)}
+[dir="rtl"] .service.active .demo-btn i{transform:rotate(90deg)}
+@media(max-width:640px){.hero-actions .btn{flex:1 1 100%;text-align:center}}

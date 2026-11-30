@@ -107,7 +107,7 @@
       option.querySelectorAll('.lm-code')[0].textContent = label(item[0]);
       panel.appendChild(option);
       options.push(option);
-      option.addEventListener('click', function () { window.setLang(item[0]); closeMenu(true); });
+      option.addEventListener('click', function () { window.setLang(item[0]); closeMenu(false); });
     });
     document.body.appendChild(backdrop);
     document.body.appendChild(panel);
@@ -155,9 +155,9 @@
     }
     trigger.setAttribute('aria-controls', panel.id);
     trigger.addEventListener('click', function () { isOpen ? closeMenu(false) : openMenu(); });
-    backdrop.addEventListener('click', function () { closeMenu(true); });
+    backdrop.addEventListener('click', function () { closeMenu(false); });
     document.addEventListener('pointerdown', function (event) {
-      if (isOpen && !panel.contains(event.target) && !trigger.contains(event.target)) closeMenu(true);
+      if (isOpen && !panel.contains(event.target) && !trigger.contains(event.target)) closeMenu(false);
     });
     document.addEventListener('keydown', function (event) {
       if (!isOpen) return;
