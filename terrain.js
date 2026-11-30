@@ -55,8 +55,8 @@
     ' float contour=smoothstep(0.16,0.02,abs(fract(11.0*h)-0.5));',
     ' float scanZ=1.3-fract(uTime/7.0)*9.0;float scan=exp(-pow((z-scanZ)/0.16,2.0));',
     ' gl_PointSize=(1.35+5.6/depth)*uDpr*(1.0+0.6*contour+0.7*scan+0.8*bump+0.9*ring);',
-    // ramp: dark graphite low, red mid, white peaks
-    ' vec3 lo=vec3(0.22,0.2,0.22),mid=vec3(1.0,0.16,0.16),hi=vec3(1.0,0.96,0.94);',
+    // ramp: ink indigo low, blueberry mid, pale blue peaks
+    ' vec3 lo=vec3(0.16,0.21,0.33),mid=vec3(0.36,0.48,0.72),hi=vec3(0.82,0.88,0.98);',
     ' vec3 c=h<0.45?mix(lo,mid,smoothstep(0.05,0.45,h)):mix(mid,hi,smoothstep(0.45,0.95,h));',
     ' c*=0.55+1.25*contour;',
     ' c=mix(c,vec3(1.0),clamp(0.55*scan+0.5*ring+0.35*bump,0.0,0.9));',
@@ -127,7 +127,7 @@
 
   var fly = 0, time = 0, grow = reduced ? 1 : 0, last = performance.now(), raf = 0;
   function draw() {
-    gl.clearColor(0.035, 0.035, 0.04, 1);
+    gl.clearColor(0.118, 0.122, 0.149, 1);
     gl.clear(gl.COLOR_BUFFER_BIT);
     gl.uniform1f(U.uFly, fly); gl.uniform1f(U.uTime, time); gl.uniform1f(U.uGrow, grow);
     gl.uniform1f(U.uCamX, camX);
