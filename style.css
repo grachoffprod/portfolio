@@ -57,6 +57,20 @@ h2{font-size:clamp(28px,4.4vw,44px);letter-spacing:-.035em;margin:40px 0 20px}
 
 .price-note{margin-top:18px}
 
+/* Cases + about */
+.cases-lead{margin:-8px 0 20px}
+.cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.case{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.case-tag{align-self:flex-start;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--red);background:var(--red-dim);border-radius:99px;padding:3px 10px}
+.case h3{margin:14px 0 12px;font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.case dl{margin:0 0 18px}
+.case dt{font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+.case dd{margin:2px 0 0}
+.case-link{margin-top:auto;color:var(--text);font-weight:700;text-decoration:none;border-bottom:1px solid var(--line);align-self:flex-start;transition:color .2s,border-color .2s}
+.case-link:hover{color:var(--red);border-color:var(--red)}
+.about p{max-width:720px;font-size:19px;color:var(--muted);margin:0}
+@media(max-width:900px){.cases{grid-template-columns:1fr}}
+
 .contact{text-align:center;padding-top:40px;padding-bottom:70px}
 .contact h2{font-size:clamp(34px,6vw,60px)}
 .contact p{color:var(--muted);margin:0 auto 28px;max-width:520px}
