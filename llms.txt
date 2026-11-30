@@ -1,0 +1,22 @@
+# Yakov — websites, bots and automation for small businesses
+
+> Freelance developer. Builds landing pages, price calculators, lead quizzes, Telegram booking bots, automations and AI assistants for small businesses. Fixed price agreed upfront, ready in a few days, 50% upfront and 50% on delivery. The site is available in 8 languages (EN, RU, UK, DE, ES, FR, ZH, AR). All examples are demos with made-up data.
+
+## Services
+
+- [Website fixes](https://grachoff.pages.dev/demos/fixes/): broken layout, mobile version, slow loading. From $20.
+- [Landing page](https://grachoff.pages.dev/demos/landing/): a page that turns visitors into requests. From $80.
+- [Price calculator](https://grachoff.pages.dev/demos/calculator/): clients see the price and leave a request. From $50.
+- [Telegram booking bot](https://grachoff.pages.dev/demos/bot/): clients book on their own in Telegram. From $100.
+- [Automation](https://grachoff.pages.dev/demos/automation/): requests land in a spreadsheet and Telegram. From $60.
+- [AI assistant](https://grachoff.pages.dev/demos/ai/): answers clients' questions 24/7. From $120.
+
+## Live demos
+
+- [Price calculator for ceilings, windows, cleaning and renovation](https://grachoff.pages.dev/calc/)
+- [Lead quiz for a custom kitchen maker](https://grachoff.pages.dev/quiz/)
+
+## Contact
+
+- [Order a project](https://grachoff.pages.dev/order/): short brief form, reply with price and deadline.
+- Email: yakovg@purelymail.com
