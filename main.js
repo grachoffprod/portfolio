@@ -45,6 +45,25 @@
     }
   }
 
+  // Hero phones follow the cursor and spread on scroll (desktop only).
+  var hv = document.querySelector('.hero-visual');
+  if (hv && finePointer && !reduced) {
+    var hvFrame = 0, tx = 0, ty = 0;
+    function hvUpdate() {
+      hvFrame = 0;
+      hv.style.setProperty('--px', tx.toFixed(3));
+      hv.style.setProperty('--py', ty.toFixed(3));
+      hv.style.setProperty('--sp', Math.min(1, Math.max(0, window.scrollY / 500)).toFixed(3));
+    }
+    function hvSchedule() { if (!hvFrame) hvFrame = requestAnimationFrame(hvUpdate); }
+    window.addEventListener('pointermove', function (e) {
+      tx = (e.clientX / window.innerWidth) * 2 - 1;
+      ty = (e.clientY / window.innerHeight) * 2 - 1;
+      hvSchedule();
+    });
+    window.addEventListener('scroll', hvSchedule, { passive: true });
+  }
+
   // Keep the marquee idle outside the viewport and while its page is hidden.
   var marqueeTrack = document.querySelector('.marquee-track');
   if (marqueeTrack) {

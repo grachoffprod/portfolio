@@ -119,3 +119,41 @@ footer{text-align:center}
   .service,.visible .service{opacity:1;translate:0 0;will-change:auto;transition:border-color .2s,background .2s}
   .service.dim{opacity:1}
 }
+/* Visuals: demo previews */
+.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero-visual{position:relative;height:440px}
+.hero-visual img{position:absolute;top:50%;left:50%;width:46%;height:auto;border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.hero-visual{--px:0;--py:0;--sp:0;perspective:1200px}
+.hero-visual img{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.hero-visual img:nth-child(1){transform:translate(calc(-118% - var(--sp)*40px + var(--px)*-14px),calc(-46% + var(--py)*-10px)) rotate(calc(-8deg - var(--sp)*6deg)) rotateY(calc(var(--px)*10deg))}
+.hero-visual img:nth-child(2){transform:translate(calc(-50% + var(--px)*22px),calc(-54% + var(--py)*16px - var(--sp)*30px)) rotateX(calc(var(--py)*-8deg)) rotateY(calc(var(--px)*12deg));z-index:2}
+.hero-visual img:nth-child(3){transform:translate(calc(18% + var(--sp)*40px + var(--px)*-14px),calc(-46% + var(--py)*-10px)) rotate(calc(8deg + var(--sp)*6deg)) rotateY(calc(var(--px)*10deg))}
+.thumb{display:block;height:150px;margin:-6px -6px 14px;border-radius:12px;overflow:hidden;background:#000}
+.thumb img{display:block;width:100%;height:auto}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.hero-visual{height:300px;max-width:420px;width:100%;margin:0 auto}}
+@media(max-width:640px){.hero-visual{height:250px}.hero-visual img{box-shadow:0 12px 30px rgba(0,0,0,.5);border-radius:20px}.thumb{height:120px}}
+.hero{overflow-x:clip}
+@media(max-width:640px){.hero-visual{height:270px;margin-top:8px}.hero-visual img{width:38%}}
+
+/* Apple-like entrance */
+@keyframes riseIn{from{opacity:0;transform:translateY(34px);filter:blur(10px)}to{opacity:1;transform:none;filter:blur(0)}}
+@keyframes phoneIn{from{opacity:0;transform:translateY(60px) scale(.92)}to{opacity:1;transform:none}}
+.hero-text>*{animation:riseIn 1s cubic-bezier(.2,.8,.2,1) both}
+.hero-text>:nth-child(2){animation-delay:.12s}
+.hero-text>:nth-child(3){animation-delay:.24s}
+.hero-visual{animation:phoneIn 1.2s cubic-bezier(.2,.8,.2,1) .3s both}
+.reveal{opacity:0;transform:translateY(48px) scale(.98);filter:blur(8px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1),filter 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.visible{opacity:1;transform:none;filter:none}
+.reveal h2{transition:letter-spacing 1.2s cubic-bezier(.2,.8,.2,1)}
+.reveal:not(.visible) h2{letter-spacing:.02em}
+/* Phone: same idea, lighter (no blur, shorter) */
+@media(max-width:640px){
+  @keyframes riseInLite{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .hero-text>*{animation:riseInLite .6s ease-out both}
+  .hero-visual{animation:riseInLite .7s ease-out .25s both}
+  .hero-visual img{transition:none}
+  .reveal{opacity:0;transform:translateY(20px);filter:none;transition:opacity .5s ease-out,transform .5s ease-out}
+  .reveal.visible{opacity:1;transform:none}
+  .reveal:not(.visible) h2{letter-spacing:inherit}
+}
+@media(prefers-reduced-motion:reduce){.hero-text>*,.hero-visual{animation:none}.reveal{opacity:1;transform:none;filter:none}}
