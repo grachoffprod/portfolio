@@ -1,6 +1,6 @@
 (function () {
   var CONFIG = {
-    WEB3FORMS_KEY: "",
+    WEB3FORMS_KEY: "ea6dd279-020c-4515-84be-71b454cef5e8",
     WORKER_URL: "",
     USDT_ADDRESS: "",
     STRIPE_LINKS: {
