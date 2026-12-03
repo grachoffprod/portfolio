@@ -55,19 +55,19 @@
 
   var menuStyles = document.createElement('style');
   menuStyles.textContent = [
-    '.lm-trigger{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:48px;height:36px;padding:0 10px;color:#eef1f6;background:transparent;border:1px solid #3a4256;border-radius:6px;font:700 13px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer;transition:border-color .18s,background .18s}',
-    '.lm-trigger:hover,.lm-trigger[aria-expanded="true"]{border-color:#a7b0c0}.lm-trigger .lm-code{color:inherit;font-size:13px}',
+    '.lm-trigger{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:68px;height:36px;padding:0 10px;color:#eef4fd;background:#232a3c;border:1px solid #34446a;border-radius:10px;font:700 13px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer;transition:border-color .18s,background .18s}',
+    '.lm-trigger:hover,.lm-trigger[aria-expanded="true"]{border-color:#7e9bd0;background:rgba(77,100,141,.28)}',
     '.lm-trigger svg{width:16px;height:16px;flex:none}',
-    '.lm-panel{position:fixed;z-index:10001;width:220px;padding:6px;background:#252a37;border:1px solid #3a4256;border-radius:6px;opacity:0;transform-origin:top right;transition:opacity 180ms cubic-bezier(.2,.8,.2,1),transform 180ms cubic-bezier(.2,.8,.2,1)}',
+    '.lm-panel{position:fixed;z-index:10001;width:220px;padding:6px;background:#232a3c;border:1px solid #34446a;border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.5);opacity:0;transform:translateY(-6px) scale(.98);transform-origin:top right;transition:opacity 180ms cubic-bezier(.2,.8,.2,1),transform 180ms cubic-bezier(.2,.8,.2,1)}',
     '[dir="rtl"] .lm-panel{transform-origin:top left}',
-    '.lm-panel.lm-open{opacity:1}',
-    '.lm-option{display:flex;align-items:center;gap:10px;width:100%;height:42px;padding:0 12px;color:#eef4fd;background:transparent;border:0;border-radius:4px;text-align:start;font:500 14px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer}',
-    '.lm-option:hover,.lm-option:focus-visible{outline:0;background:#2b3346}',
-    '.lm-check{width:12px;color:#8ab4f8;font-size:15px;text-align:center}',
+    '.lm-panel.lm-open{opacity:1;transform:translateY(0) scale(1)}',
+    '.lm-option{display:flex;align-items:center;gap:10px;width:100%;height:42px;padding:0 12px;color:#eef4fd;background:transparent;border:0;border-radius:9px;text-align:start;font:500 14px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer}',
+    '.lm-option:hover,.lm-option:focus-visible{outline:0;background:#2c3858}',
+    '.lm-check{width:12px;color:#7e9bd0;font-size:15px;text-align:center}',
     '.lm-name{flex:1}',
     '.lm-code{color:#888;font-size:11px;text-transform:uppercase}',
     '.lm-backdrop{display:none}.lm-panel[hidden],.lm-backdrop[hidden]{display:none!important}',
-    '@media(max-width:640px){.lm-backdrop{display:block;position:fixed;z-index:10000;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:opacity 260ms ease}.lm-backdrop.lm-open{opacity:1}.lm-panel{top:auto!important;right:0!important;bottom:0!important;left:0!important;width:100%;padding:10px 18px calc(14px + env(safe-area-inset-bottom));border:0;border-top:1px solid #3a4256;border-radius:6px 6px 0 0;opacity:0;transform:translateY(100%);transition:transform 260ms cubic-bezier(.2,.8,.2,1),opacity 260ms ease}.lm-panel.lm-open{opacity:1;transform:translateY(0)}.lm-handle{display:block;width:36px;height:4px;margin:0 auto 12px;border-radius:9px;background:#555}.lm-option{height:52px}}',
+    '@media(max-width:640px){.lm-backdrop{display:block;position:fixed;z-index:10000;inset:0;background:rgba(0,0,0,.55);opacity:0;transition:opacity 260ms ease}.lm-backdrop.lm-open{opacity:1}.lm-panel{top:auto!important;right:0!important;bottom:0!important;left:0!important;width:100%;padding:10px 18px calc(14px + env(safe-area-inset-bottom));border:0;border-top:1px solid #34446a;border-radius:18px 18px 0 0;box-shadow:0 -14px 40px rgba(0,0,0,.35);opacity:0;transform:translateY(100%);transition:transform 260ms cubic-bezier(.2,.8,.2,1),opacity 260ms ease}.lm-panel.lm-open{opacity:1;transform:translateY(0)}.lm-handle{display:block;width:36px;height:4px;margin:0 auto 12px;border-radius:9px;background:#555}.lm-option{height:52px}}',
     '@media(prefers-reduced-motion:reduce){.lm-panel,.lm-backdrop,.lm-trigger{transition:none!important}}'
   ].join('\n');
   document.head.appendChild(menuStyles);
@@ -81,7 +81,7 @@
     button.setAttribute('aria-haspopup', 'listbox');
     button.setAttribute('aria-expanded', 'false');
     button.setAttribute('translate', 'no');
-    button.innerHTML = '<span class="lm-code"></span>';
+    button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"></path></svg><span class="lm-code"></span>';
     trigger.replaceWith(button);
     trigger = button;
 

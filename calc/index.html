@@ -17,7 +17,7 @@
   .head h1 { font-size:clamp(24px,4vw,36px); line-height:1.15; margin:0 0 8px; letter-spacing:-.02em; }
   .head p { margin:0 0 28px; color:var(--muted); }
   .grid { display:grid; grid-template-columns:1fr 360px; gap:24px; align-items:start; }
-  .fields { background:var(--card); border-radius:8px; padding:24px; display:flex; flex-direction:column; gap:24px; }
+  .fields { background:var(--card); border-radius:16px; padding:24px; display:flex; flex-direction:column; gap:24px; }
   .field label, .lbl { display:block; font-weight:600; margin-bottom:10px; }
   .num { display:flex; align-items:center; gap:16px; }
   .num input[type=range] { flex:1; accent-color:var(--accent); height:28px; }
@@ -39,11 +39,11 @@
   .check:has(input:checked) { border-color:var(--accent); }
   .check input:focus-visible + .box, .chip:focus-visible, .tab:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   .side { position:sticky; top:20px; display:flex; flex-direction:column; gap:12px; }
-  .total-card { background:var(--ink); color:#fff; border-radius:8px; padding:22px 24px; }
+  .total-card { background:var(--ink); color:#fff; border-radius:16px; padding:22px 24px; }
   .t-lbl { font-size:14px; opacity:.7; }
   .total { font-size:40px; font-weight:700; letter-spacing:-.02em; font-variant-numeric:tabular-nums; margin:4px 0 8px; }
   .note { margin:0; font-size:13px; opacity:.65; }
-  .lead { background:var(--card); border-radius:8px; padding:20px; display:flex; flex-direction:column; gap:10px; }
+  .lead { background:var(--card); border-radius:16px; padding:20px; display:flex; flex-direction:column; gap:10px; }
   .lead input { font:inherit; padding:13px 14px; border:1.5px solid var(--line); border-radius:10px; }
   .lead input:focus { outline:none; border-color:var(--accent); }
   .hp { position:absolute; left:-9999px; }
