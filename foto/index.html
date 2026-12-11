@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grachoff Foto & Video · Innhold for bedrifter i Oslo</title>
+<meta name="description" content="Foto, reels og plakater for kafeer, frisører og butikker i Oslo. Fast pris per måned. Gratis prøveopptak.">
+<link rel="canonical" href="https://grachoff.pages.dev/foto/">
+<meta property="og:title" content="Grachoff Foto & Video">
+<meta property="og:description" content="Foto, reels og plakater for bedrifter i Oslo. Fast pris per måned.">
+<style>
+:root{--bg:#0d0d0d;--bg2:#161616;--line:#2a2a2a;--fg:#f2efe9;--mute:#9b978f;--acc:#d9ff3f;--rec:#ff3b30}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-weight:800;letter-spacing:.14em;font-size:15px;text-decoration:none}
+.logo b{color:var(--acc)}
+.navr{display:flex;gap:18px;align-items:center;font-size:14px}
+.navr a{text-decoration:none;color:var(--mute)}
+.navr a:hover{color:var(--fg)}
+.langs button{background:none;border:0;color:var(--mute);font:inherit;font-size:13px;cursor:pointer;padding:4px}
+.langs button.on{color:var(--fg);text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-block;background:var(--acc);color:#0d0d0d;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:6px;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:none;color:var(--fg);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.08)}
+/* hero viewfinder */
+.hero{padding:56px 0 40px}
+.vf{position:relative;border:1px solid var(--line);padding:64px 40px 56px;min-height:440px;display:flex;flex-direction:column;justify-content:flex-end}
+.vf i{position:absolute;width:26px;height:26px;border-color:var(--fg);border-style:solid}
+.vf i:nth-child(1){top:14px;left:14px;border-width:2px 0 0 2px}
+.vf i:nth-child(2){top:14px;right:14px;border-width:2px 2px 0 0}
+.vf i:nth-child(3){bottom:14px;left:14px;border-width:0 0 2px 2px}
+.vf i:nth-child(4){bottom:14px;right:14px;border-width:0 2px 2px 0}
+.rec{position:absolute;top:22px;left:52px;font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.12em;display:flex;align-items:center;gap:8px}
+.rec:before{content:"";width:9px;height:9px;border-radius:50%;background:var(--rec);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.15}}
+.tc{position:absolute;top:22px;right:52px;font:500 12px/1 ui-monospace,Menlo,monospace;color:var(--mute)}
+.meta{position:absolute;bottom:24px;right:52px;font:500 12px/1 ui-monospace,Menlo,monospace;color:var(--mute)}
+h1{font-size:clamp(38px,7vw,78px);line-height:1.02;letter-spacing:-.02em;font-weight:800;max-width:14ch}
+h1 em{font-style:normal;color:var(--acc)}
+.lead{color:var(--mute);font-size:clamp(17px,2vw,20px);max-width:44ch;margin:20px 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(28px,4vw,42px);letter-spacing:-.015em;line-height:1.1;margin-bottom:12px}
+.sub{color:var(--mute);max-width:56ch;margin-bottom:36px}
+.kicker{font:600 12px/1 ui-monospace,Menlo,monospace;letter-spacing:.14em;color:var(--acc);margin-bottom:14px;text-transform:uppercase}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column}
+.card.hot{border-color:var(--acc)}
+.card h3{font-size:20px;margin-bottom:4px}
+.price{font-size:34px;font-weight:800;margin:14px 0 2px}
+.price small{font-size:15px;color:var(--mute);font-weight:500}
+.card ul{list-style:none;margin:18px 0 24px;flex:1}
+.card li{padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.card li:last-child{border:0}
+.tag{align-self:flex-start;font-size:12px;font-weight:700;background:var(--acc);color:#0d0d0d;padding:4px 8px;border-radius:4px;margin-bottom:12px}
+.free{display:flex;gap:28px;align-items:center;justify-content:space-between;background:var(--acc);color:#0d0d0d;border-radius:10px;padding:34px}
+.free h2{margin:0 0 6px}
+.free p{max-width:52ch}
+.free .btn{background:#0d0d0d;color:var(--fg);white-space:nowrap}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step{border-top:2px solid var(--fg);padding-top:16px}
+.step:before{counter-increment:s;content:"0" counter(s);font:600 13px ui-monospace,Menlo,monospace;color:var(--acc)}
+.step h3{margin:8px 0 6px;font-size:19px}
+.step p{color:var(--mute);font-size:15px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal figure{aspect-ratio:4/5;background:var(--bg2);border:1px solid var(--line);border-radius:8px;overflow:hidden;position:relative}
+.gal img,.gal video{width:100%;height:100%;object-fit:cover;display:block}
+.gal figure.empty{display:flex;align-items:center;justify-content:center;color:#555;font:500 12px ui-monospace,Menlo,monospace}
+.extra{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.extra .card p{color:var(--mute);font-size:15px;margin-top:6px}
+.extra .from{margin-top:14px;font-weight:700}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--mute)}
+label.full{grid-column:1/-1}
+input,select,textarea{background:var(--bg2);border:1px solid var(--line);color:var(--fg);border-radius:6px;padding:13px 14px;font:inherit;font-size:16px}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--acc)}
+textarea{min-height:110px;resize:vertical}
+.hp{position:absolute;left:-9999px}
+.ok,.err{grid-column:1/-1;padding:14px;border-radius:6px}
+.ok{background:#1d2a0b;color:var(--acc)}
+.err{background:#2a0f0d;color:#ff8a80}
+.faq details{border-bottom:1px solid var(--line);padding:18px 0;max-width:760px}
+.faq summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";float:right;color:var(--acc)}
+.faq details[open] summary:after{content:"−"}
+.faq p{color:var(--mute);margin-top:10px}
+footer{border-top:1px solid var(--line);padding:30px 0 50px;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:820px){
+ .grid3,.steps,.extra{grid-template-columns:1fr}
+ .gal{grid-template-columns:repeat(2,1fr)}
+ .free{flex-direction:column;align-items:flex-start}
+ form{grid-template-columns:1fr}
+ .navr a.hide-m{display:none}
+ .vf{padding:70px 22px 48px;min-height:400px}
+ .rec{left:44px}.tc{right:44px}.meta{display:none}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#top">GRACHOFF<b>.</b></a>
+  <div class="navr">
+    <a class="hide-m" href="#pakker" data-t="nav1">Pakker</a>
+    <a class="hide-m" href="#arbeid" data-t="nav2">Arbeider</a>
+    <span class="langs"><button data-l="no" class="on">NO</button><button data-l="en">EN</button><button data-l="ru">RU</button></span>
+    <a class="btn" style="padding:9px 14px;font-size:14px" href="#book" data-t="navb">Book</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="vf"><i></i><i></i><i></i><i></i>
+    <span class="rec">REC</span><span class="tc" id="tc">00:00:00:00</span><span class="meta">4K · 25FPS · OSLO</span>
+    <h1 data-t="h1">Innhold som får folk til å <em>komme innom.</em></h1>
+    <p class="lead" data-t="lead">Foto, reels og plakater for kafeer, frisører, butikker og treningssentre i Oslo. Én opptaksdag i måneden, ferdig innhold for hele måneden.</p>
+    <div class="cta"><a class="btn" href="#book" data-t="cta1">Book gratis prøveopptak</a><a class="btn ghost" href="#pakker" data-t="cta2">Se priser</a></div>
+  </div>
+</div></header>
+
+<section id="pakker"><div class="wrap">
+  <div class="kicker" data-t="k1">Månedlige pakker</div>
+  <h2 data-t="h2a">Fast pris. Ingen binding.</h2>
+  <p class="sub" data-t="suba">Du får ferdig innhold hver måned, klart til Instagram, TikTok og Google. Si opp når du vil.</p>
+  <div class="grid3">
+    <div class="card">
+      <h3>Start</h3><div class="price">3 500 kr<small data-t="mo"> / mnd</small></div>
+      <ul><li data-t="p1a">1 opptak (1–1,5 t)</li><li data-t="p1b">4 reels, klippet og ferdige</li><li data-t="p1c">10 redigerte bilder</li></ul>
+      <a class="btn ghost" href="#book" data-pkg="Start" data-t="choose">Velg</a>
+    </div>
+    <div class="card hot">
+      <span class="tag" data-t="pop">Mest valgt</span>
+      <h3>Standard</h3><div class="price">5 500 kr<small data-t="mo"> / mnd</small></div>
+      <ul><li data-t="p2a">1 opptak (2 t)</li><li data-t="p2b">8 reels, klippet og ferdige</li><li data-t="p2c">20 redigerte bilder</li><li data-t="p2d">2 plakater eller tilbudsbilder</li></ul>
+      <a class="btn" href="#book" data-pkg="Standard" data-t="choose">Velg</a>
+    </div>
+    <div class="card">
+      <h3>Pro</h3><div class="price">9 000 kr<small data-t="mo"> / mnd</small></div>
+      <ul><li data-t="p3a">2 opptak i måneden</li><li data-t="p3b">12 reels, klippet og ferdige</li><li data-t="p3c">30 redigerte bilder</li><li data-t="p3d">Plakater etter behov</li><li data-t="p3e">Vi legger ut for deg</li></ul>
+      <a class="btn ghost" href="#book" data-pkg="Pro" data-t="choose">Velg</a>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="free">
+    <div><h2 data-t="h2f">Første opptak er gratis.</h2><p data-t="pf">For de 3 første bedriftene: jeg kommer innom, filmer og gir deg 3 ferdige reels. Liker du det, fortsetter vi. Hvis ikke, beholder du videoene.</p></div>
+    <a class="btn" href="#book" data-pkg="Gratis prøveopptak" data-t="cta1">Book gratis prøveopptak</a>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker" data-t="k2">Slik fungerer det</div>
+  <h2 data-t="h2s">Tre steg, null stress.</h2>
+  <div class="steps" style="margin-top:30px">
+    <div class="step"><h3 data-t="s1h">Book en tid</h3><p data-t="s1p">Fyll ut skjemaet. Jeg svarer samme dag og vi finner en dato.</p></div>
+    <div class="step"><h3 data-t="s2h">Jeg filmer hos deg</h3><p data-t="s2p">1–2 timer i lokalet ditt. Du trenger ikke forberede noe.</p></div>
+    <div class="step"><h3 data-t="s3h">Du får ferdig innhold</h3><p data-t="s3p">Klippede reels og bilder innen 5 dager. Du betaler med Vipps eller faktura.</p></div>
+  </div>
+</div></section>
+
+<section id="arbeid"><div class="wrap">
+  <div class="kicker" data-t="k3">Arbeider</div>
+  <h2 data-t="h2w">Nylige opptak</h2>
+  <p class="sub"><span data-t="subw">Flere arbeider på Instagram:</span> <a href="https://instagram.com/grachoffprod" target="_blank" rel="noopener">@grachoffprod</a></p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker" data-t="k4">Også på bestilling</div>
+  <h2 data-t="h2e">Enkeltoppdrag</h2>
+  <div class="extra" style="margin-top:30px">
+    <div class="card"><h3 data-t="e1h">Musikkvideo</h3><p data-t="e1p">Klipp, cover og korte videoer til utgivelsen din.</p><div class="from" data-t="e1f">fra 4 000 kr</div></div>
+    <div class="card"><h3 data-t="e2h">Fotoshoot</h3><p data-t="e2p">Portretter, merkevare, produkter eller artistbilder.</p><div class="from" data-t="e2f">fra 1 500 kr</div></div>
+    <div class="card"><h3 data-t="e3h">Event</h3><p data-t="e3p">Fest, konsert eller turnering. Ferdige reels samme natt.</p><div class="from" data-t="e3f">fra 2 500 kr</div></div>
+  </div>
+</div></section>
+
+<section id="book"><div class="wrap">
+  <div class="kicker" data-t="k5">Booking</div>
+  <h2 data-t="h2b">Book et opptak</h2>
+  <p class="sub" data-t="subb">Skriv kort hva du trenger. Jeg svarer samme dag.</p>
+  <form id="f" novalidate>
+    <label><span data-t="fn">Navn</span><input name="name" required autocomplete="name"></label>
+    <label><span data-t="fc">Bedrift (valgfritt)</span><input name="company" autocomplete="organization"></label>
+    <label><span data-t="fp">Telefon eller e-post</span><input name="contact" required></label>
+    <label><span data-t="fk">Hva vil du booke?</span>
+      <select name="package">
+        <option value="Gratis prøveopptak" data-t="o0">Gratis prøveopptak</option>
+        <option value="Start">Start · 3 500 kr/mnd</option>
+        <option value="Standard">Standard · 5 500 kr/mnd</option>
+        <option value="Pro">Pro · 9 000 kr/mnd</option>
+        <option value="Musikkvideo" data-t="e1h">Musikkvideo</option>
+        <option value="Fotoshoot" data-t="e2h">Fotoshoot</option>
+        <option value="Event" data-t="e3h">Event</option>
+        <option value="Annet" data-t="o9">Annet</option>
+      </select></label>
+    <label><span data-t="fd">Ønsket dato</span><input name="wish_date" type="date"></label>
+    <label class="hp">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+    <label class="full"><span data-t="fm">Melding (valgfritt)</span><textarea name="message"></textarea></label>
+    <div class="full" style="grid-column:1/-1"><button class="btn" id="sb" type="submit" data-t="send">Send forespørsel</button></div>
+    <div class="ok" id="ok" hidden data-t="okm">Takk! Jeg tar kontakt i dag.</div>
+    <div class="err" id="err" hidden data-t="errm">Noe gikk galt. Skriv til meg på Instagram @grachoffprod.</div>
+  </form>
+</div></section>
+
+<section class="faq"><div class="wrap">
+  <div class="kicker">FAQ</div>
+  <h2 data-t="h2q">Vanlige spørsmål</h2>
+  <details><summary data-t="q1">Er det bindingstid?</summary><p data-t="a1">Nei. Du betaler for én måned om gangen og kan si opp når som helst.</p></details>
+  <details><summary data-t="q2">Hvordan betaler jeg?</summary><p data-t="a2">Med Vipps eller faktura etter at du har fått innholdet.</p></details>
+  <details><summary data-t="q3">Hvor lang tid tar det?</summary><p data-t="a3">Opptaket tar 1–2 timer. Ferdig innhold får du innen 5 dager.</p></details>
+  <details><summary data-t="q4">Må jeg være med på video?</summary><p data-t="a4">Nei. Vi kan filme lokalet, produktene og prosessen. Ansikter bare hvis du vil.</p></details>
+</div></section>
+
+<footer><div class="wrap"><span>© <span id="y"></span> Grachoff Foto & Video · Oslo</span><a href="https://instagram.com/grachoffprod" target="_blank" rel="noopener">Instagram @grachoffprod</a></div></footer>
+
+<script>
+// Put your work here: images or short mp4 files inside foto/work/
+var WORK = [];
+var ENDPOINT = "https://nxokrpuhnbcrwfmycygj.supabase.co/functions/v1/foto-book";
+var T = {
+ en:{nav1:"Packages",nav2:"Work",navb:"Book",h1:"Content that makes people <em>walk in.</em>",lead:"Photos, reels and posters for cafés, barbers, shops and gyms in Oslo. One shoot a month, finished content for the whole month.",cta1:"Book a free test shoot",cta2:"See prices",k1:"Monthly packages",h2a:"Fixed price. No lock-in.",suba:"You get finished content every month, ready for Instagram, TikTok and Google. Cancel any time.",mo:" / mo",p1a:"1 shoot (1–1.5 h)",p1b:"4 reels, edited and ready",p1c:"10 edited photos",p2a:"1 shoot (2 h)",p2b:"8 reels, edited and ready",p2c:"20 edited photos",p2d:"2 posters or offer graphics",p3a:"2 shoots a month",p3b:"12 reels, edited and ready",p3c:"30 edited photos",p3d:"Posters as needed",p3e:"We post for you",choose:"Choose",pop:"Most popular",h2f:"Your first shoot is free.",pf:"For the first 3 businesses: I come by, film and give you 3 finished reels. If you like it, we continue. If not, you keep the videos.",k2:"How it works",h2s:"Three steps, zero stress.",s1h:"Book a time",s1p:"Fill in the form. I reply the same day and we pick a date.",s2h:"I film at your place",s2p:"1–2 hours on site. You don't need to prepare anything.",s3h:"You get finished content",s3p:"Edited reels and photos within 5 days. Pay with Vipps or invoice.",k3:"Work",h2w:"Recent shoots",subw:"More work on Instagram:",k4:"Also on request",h2e:"One-off jobs",e1h:"Music video",e1p:"Clip, cover and short videos for your release.",e1f:"from 4 000 kr",e2h:"Photoshoot",e2p:"Portraits, brand, products or artist photos.",e2f:"from 1 500 kr",e3h:"Event",e3p:"Party, concert or tournament. Finished reels the same night.",e3f:"from 2 500 kr",k5:"Booking",h2b:"Book a shoot",subb:"Tell me briefly what you need. I reply the same day.",fn:"Name",fc:"Business (optional)",fp:"Phone or email",fk:"What do you want to book?",o0:"Free test shoot",o9:"Other",fd:"Preferred date",fm:"Message (optional)",send:"Send request",okm:"Thanks! I'll get back to you today.",errm:"Something went wrong. Message me on Instagram @grachoffprod.",h2q:"FAQ",q1:"Is there a lock-in?",a1:"No. You pay one month at a time and can cancel any time.",q2:"How do I pay?",a2:"Vipps or invoice after you've received the content.",q3:"How long does it take?",a3:"The shoot takes 1–2 hours. You get finished content within 5 days.",q4:"Do I have to be on camera?",a4:"No. We can film the place, the products and the process. Faces only if you want."},
+ ru:{nav1:"Пакеты",nav2:"Работы",navb:"Записаться",h1:"Контент, после которого к вам <em>приходят.</em>",lead:"Фото, рилсы и плакаты для кафе, барбершопов, магазинов и спортзалов в Осло. Одна съёмка в месяц, готовый контент на весь месяц.",cta1:"Бесплатная пробная съёмка",cta2:"Цены",k1:"Пакеты на месяц",h2a:"Фиксированная цена. Без договора на год.",suba:"Каждый месяц вы получаете готовый контент для Instagram, TikTok и Google. Отменить можно в любой момент.",mo:" / мес",p1a:"1 съёмка (1–1,5 ч)",p1b:"4 готовых рилса",p1c:"10 обработанных фото",p2a:"1 съёмка (2 ч)",p2b:"8 готовых рилсов",p2c:"20 обработанных фото",p2d:"2 плаката или афиши акций",p3a:"2 съёмки в месяц",p3b:"12 готовых рилсов",p3c:"30 обработанных фото",p3d:"Плакаты по запросу",p3e:"Публикуем за вас",choose:"Выбрать",pop:"Чаще всего берут",h2f:"Первая съёмка бесплатно.",pf:"Для первых 3 бизнесов: приду, сниму и отдам 3 готовых рилса. Понравится, продолжим. Нет, видео останутся у вас.",k2:"Как это работает",h2s:"Три шага, без хлопот.",s1h:"Запишитесь",s1p:"Заполните форму. Отвечу в тот же день, выберем дату.",s2h:"Снимаю у вас",s2p:"1–2 часа на месте. Готовить ничего не нужно.",s3h:"Получаете готовое",s3p:"Рилсы и фото за 5 дней. Оплата через Vipps или по счёту.",k3:"Работы",h2w:"Последние съёмки",subw:"Больше работ в Instagram:",k4:"Также на заказ",h2e:"Разовые заказы",e1h:"Клип",e1p:"Клип, обложка и короткие видео к релизу.",e1f:"от 4 000 крон",e2h:"Фотосессия",e2p:"Портреты, бренд, товары или фото для артиста.",e2f:"от 1 500 крон",e3h:"Событие",e3p:"Вечеринка, концерт или турнир. Готовые рилсы в ту же ночь.",e3f:"от 2 500 крон",k5:"Запись",h2b:"Записаться на съёмку",subb:"Коротко напишите, что нужно. Отвечу в тот же день.",fn:"Имя",fc:"Бизнес (необязательно)",fp:"Телефон или почта",fk:"Что хотите заказать?",o0:"Бесплатная пробная съёмка",o9:"Другое",fd:"Желаемая дата",fm:"Сообщение (необязательно)",send:"Отправить заявку",okm:"Спасибо! Свяжусь с вами сегодня.",errm:"Что-то пошло не так. Напишите мне в Instagram @grachoffprod.",h2q:"Частые вопросы",q1:"Нужно подписывать договор надолго?",a1:"Нет. Оплата за один месяц, отменить можно в любой момент.",q2:"Как оплатить?",a2:"Через Vipps или по счёту после получения контента.",q3:"Сколько это занимает?",a3:"Съёмка 1–2 часа. Готовый контент в течение 5 дней.",q4:"Мне нужно быть в кадре?",a4:"Нет. Можно снимать помещение, товары и процесс. Лица только если хотите."}
+};
+var NO = {};
+document.querySelectorAll('[data-t]').forEach(function(e){NO[e.dataset.t]=e.innerHTML});
+var lang='no';
+function setLang(l){
+  lang=l; document.documentElement.lang=l;
+  document.querySelectorAll('[data-t]').forEach(function(e){var k=e.dataset.t;var v=l==='no'?NO[k]:(T[l]&&T[l][k]);if(v!=null)e.innerHTML=v});
+  document.querySelectorAll('.langs button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});
+  try{localStorage.setItem('gf_lang',l)}catch(e){}
+}
+document.querySelectorAll('.langs button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+var saved=null;try{saved=localStorage.getItem('gf_lang')}catch(e){}
+var nl=(navigator.language||'').slice(0,2);
+setLang(saved||(nl==='ru'||nl==='uk'?'ru':(nl==='nb'||nl==='nn'||nl==='no'?'no':(nl?'en':'no'))));
+// package buttons preselect
+document.querySelectorAll('[data-pkg]').forEach(function(a){a.addEventListener('click',function(){document.querySelector('[name=package]').value=a.dataset.pkg})});
+// timecode
+var t0=Date.now();setInterval(function(){var s=(Date.now()-t0)/1000,f=Math.floor((s%1)*25),p=function(n){return('0'+n).slice(-2)};document.getElementById('tc').textContent=p(Math.floor(s/3600))+':'+p(Math.floor(s/60)%60)+':'+p(Math.floor(s)%60)+':'+p(f)},40);
+document.getElementById('y').textContent=new Date().getFullYear();
+// gallery
+var g=document.getElementById('gal');
+if(!WORK.length)g.style.display='none';
+for(var i=0;i<WORK.length;i++){var fig=document.createElement('figure');var w=WORK[i];
+  if(!w){fig.className='empty';fig.textContent='0'+(i+1)}
+  else if(/\.mp4$/i.test(w)){fig.innerHTML='<video src="work/'+w+'" muted loop playsinline autoplay></video>'}
+  else{fig.innerHTML='<img loading="lazy" alt="" src="work/'+w+'">'}
+  g.appendChild(fig)}
+// form
+var f=document.getElementById('f'),sb=document.getElementById('sb');
+f.addEventListener('submit',function(e){e.preventDefault();
+  var d={};new FormData(f).forEach(function(v,k){d[k]=v});d.lang=lang;
+  document.getElementById('ok').hidden=true;document.getElementById('err').hidden=true;
+  if(!d.name.trim()||d.contact.trim().length<5){f.contact.focus();if(!d.name.trim())f.name.focus();return}
+  sb.disabled=true;sb.style.opacity=.6;
+  fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
+   .then(function(r){if(!r.ok)throw 0;document.getElementById('ok').hidden=false;f.reset()})
+   .catch(function(){document.getElementById('err').hidden=false})
+   .finally(function(){sb.disabled=false;sb.style.opacity=1});
+});
+</script>
+</body>
+</html>
