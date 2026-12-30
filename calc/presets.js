@@ -11,7 +11,7 @@
 window.CALC_PRESETS = {
   ceilings: {
     tab: "tabCeil", title: "c_title", subtitle: "c_sub", note: "c_note", cta: "c_cta",
-    accent: "#2f6fed", minTotal: 90,
+    accent: "#7e9bd0", minTotal: 90,
     fields: [
       { id: "area", type: "number", label: "c_area", unit: "m2", min: 1, max: 300, step: 1, default: 18 },
       { id: "material", type: "select", label: "c_mat", perUnit: "area", options: [
@@ -27,7 +27,7 @@ window.CALC_PRESETS = {
 
   windows: {
     tab: "tabWin", title: "w_title", subtitle: "w_sub", note: "w_note", cta: "w_cta",
-    accent: "#0f9d76", minTotal: 120,
+    accent: "#7e9bd0", minTotal: 120,
     fields: [
       { id: "type", type: "select", label: "w_type", options: [
         { label: "w_1", price: 130 }, { label: "w_2", price: 220 },
@@ -49,7 +49,7 @@ window.CALC_PRESETS = {
 
   cleaning: {
     tab: "tabClean", title: "k_title", subtitle: "k_sub", note: "k_note", cta: "k_cta",
-    accent: "#7b4fe0", minTotal: 35,
+    accent: "#7e9bd0", minTotal: 35,
     fields: [
       { id: "area", type: "number", label: "k_area", unit: "m2", min: 10, max: 400, step: 1, default: 50 },
       { id: "kind", type: "select", label: "k_kind", perUnit: "area", options: [
@@ -64,7 +64,7 @@ window.CALC_PRESETS = {
 
   repair: {
     tab: "tabRep", title: "r_title", subtitle: "r_sub", note: "r_note", cta: "r_cta",
-    accent: "#e0682f", minTotal: 600,
+    accent: "#7e9bd0", minTotal: 600,
     fields: [
       { id: "area", type: "number", label: "r_area", unit: "m2", min: 5, max: 500, step: 1, default: 45 },
       { id: "kind", type: "select", label: "r_kind", perUnit: "area", options: [
