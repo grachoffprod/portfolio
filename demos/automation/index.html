@@ -3,24 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#1e1f26">
 <title data-i18n="title">Automation · Demo</title>
 <link rel="stylesheet" href="../demo.css">
 <style>
 /* Website form inside the phone */
-.form-site{position:absolute;inset:0;background:#fff;color:#14161a;padding:52px 18px 18px;display:flex;flex-direction:column;gap:12px}
+.form-site{position:absolute;inset:0;background:#fff;color:#1e1f26;padding:52px 18px 18px;display:flex;flex-direction:column;gap:12px}
 .form-site .brand{font-weight:900;font-size:14px;letter-spacing:.04em}
 .form-site .mh{margin:0 0 4px;font-size:21px;line-height:1.15;letter-spacing:-.02em}
-.form-site p{margin:0 0 6px;color:#5b616b;font-size:13.5px}
-.fld{border:1.5px solid #dde0e5;border-radius:12px;padding:11px 12px;font-size:14px;min-height:44px;transition:border-color .2s}
-.fld:empty:before{content:attr(data-ph);color:#7b818b}
-.fld.focus{border-color:#14161a}
-.f-btn{margin-top:4px;border-radius:12px;padding:12px;background:#14161a;color:#fff;text-align:center;font-weight:800;font-size:14px;transition:transform .2s,background .2s}
-.f-btn.tap{transform:scale(.95);background:var(--red)}
+.form-site p{margin:0 0 6px;color:#55627a;font-size:13.5px}
+.fld{border:1.5px solid #d5deec;border-radius:12px;padding:11px 12px;font-size:14px;min-height:44px;transition:border-color .2s}
+.fld:empty:before{content:attr(data-ph);color:#6b7890}
+.fld.focus{border-color:#1e1f26}
+.f-btn{margin-top:4px;border-radius:12px;padding:12px;background:#1e1f26;color:#fff;text-align:center;font-weight:800;font-size:14px;transition:transform .2s,background .2s}
+.f-btn.tap{transform:scale(.95);background:var(--fill)}
 .ok-screen{position:absolute;inset:0;background:#fff;display:grid;place-content:center;justify-items:center;gap:8px;text-align:center;padding:30px;opacity:0;transition:opacity .5s}
 .ok-screen.on{opacity:1}
-.ok-screen i{width:56px;height:56px;border-radius:50%;background:#14161a;color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
-.ok-screen b{font-size:19px}.ok-screen p{margin:0;color:#5b616b;font-size:14px}
+.ok-screen i{width:56px;height:56px;border-radius:50%;background:#1e1f26;color:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
+.ok-screen b{font-size:19px}.ok-screen p{margin:0;color:#55627a;font-size:14px}
 /* Flow on the right */
 .flow{display:grid;gap:10px}
 .node{display:flex;gap:12px;align-items:center;padding:12px 14px;border-radius:14px;background:var(--panel2);border:1px solid var(--line);transition:border-color .35s,background .35s}
@@ -28,7 +28,7 @@
 .node b{display:block;font-size:15px}
 .node small{color:var(--muted);font-size:13px}
 .node .st{margin-inline-start:auto;font-size:12.5px;font-weight:700;color:var(--muted);white-space:nowrap}
-.node.on{border-color:rgba(255,45,45,.6);background:var(--red-dim)}
+.node.on{border-color:rgba(126,155,208,.6);background:var(--red-dim)}
 .node.ok .st{color:var(--green)}
 .wire{height:14px;width:2px;margin-inline-start:31px;background:var(--line);position:relative;overflow:hidden}
 .wire.on:after{content:"";position:absolute;left:0;right:0;top:-14px;height:14px;background:var(--red);animation:flowdown .5s linear forwards}

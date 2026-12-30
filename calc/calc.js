@@ -31,7 +31,7 @@
         state[f.id] = f.type === "number" ? f.default ?? f.min ?? 0 : f.type === "select" ? 0 : !!f.default;
       }
     }
-    document.documentElement.style.setProperty("--accent", cfg.accent || "#2f6fed");
+    document.documentElement.style.setProperty("--accent", cfg.accent || "#7e9bd0");
     render();
   }
 

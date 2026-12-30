@@ -3,21 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#1e1f26">
 <title data-i18n="title">Website fixes · Demo</title>
 <link rel="stylesheet" href="../demo.css">
 <style>
-.fsite{position:absolute;inset:0;background:#fbf7f4;color:#2a1f22;overflow:hidden;padding:48px 0 0}
+.fsite{position:absolute;inset:0;background:#f4f7fc;color:#1e1f26;overflow:hidden;padding:48px 0 0}
 .fs-nav{display:flex;justify-content:space-between;align-items:center;padding:6px 18px 12px;font-weight:900;letter-spacing:.08em;font-size:14px}
 .fs-nav i{font-style:normal;font-size:20px;letter-spacing:0}
-.fs-img{margin:0 18px;height:170px;border-radius:16px;background:linear-gradient(160deg,#f3c6cf,#e88fa1 55%,#c9677c);position:relative;overflow:hidden;transition:all .9s var(--ease)}
+.fs-img{margin:0 18px;height:170px;border-radius:16px;background:linear-gradient(160deg,#d0e1f9,#8fa9d8 55%,#4d648d);position:relative;overflow:hidden;transition:all .9s var(--ease)}
 .fs-img:before,.fs-img:after{content:"";position:absolute;border-radius:50%;background:#fff6;transition:all .9s var(--ease)}
 .fs-img:before{width:90px;height:90px;left:22%;top:30%}
 .fs-img:after{width:60px;height:60px;right:18%;top:18%}
 .fs-body{padding:16px 18px;display:grid;gap:10px}
 .fs-title{margin:0;font-size:26px;line-height:1.1;letter-spacing:-.02em;transition:all .9s var(--ease);white-space:normal}
-.fs-text{margin:0;font-size:14px;line-height:1.45;color:#6e5c61;transition:all .9s var(--ease)}
-.fs-btn{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#2a1f22;color:#fff;border-radius:99px;padding:11px 18px;font-weight:800;font-size:14px;transition:all .9s var(--ease)}
+.fs-text{margin:0;font-size:14px;line-height:1.45;color:#55627a;transition:all .9s var(--ease)}
+.fs-btn{justify-self:start;display:inline-flex;align-items:center;gap:8px;background:#1e1f26;color:#fff;border-radius:99px;padding:11px 18px;font-weight:800;font-size:14px;transition:all .9s var(--ease)}
 .fs-btn.tg{background:#2aa1da}
 .speed{position:absolute;left:0;right:0;top:44px;height:3px;background:#0001}
 .speed i{display:block;height:100%;width:0;background:var(--red)}
@@ -28,12 +28,12 @@
 .broken .fs-btn{transform:translateX(260px);opacity:.9}
 /* audit markers */
 .mark{position:absolute;z-index:4;border:2px solid var(--red);border-radius:10px;opacity:0;transform:scale(1.06);transition:opacity .35s,transform .35s var(--ease);pointer-events:none}
-.mark span{position:absolute;top:-12px;inset-inline-start:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
+.mark span{position:absolute;top:-12px;inset-inline-start:8px;background:var(--fill);color:#fff;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;white-space:nowrap}
 .mark.on{opacity:1;transform:none}
 .report{display:grid;gap:6px}
 .report div{display:grid;grid-template-columns:1fr auto auto auto;gap:10px;align-items:center;padding:10px 12px;border-radius:10px;background:var(--panel2);font-size:14px}
 .report span{color:var(--muted)}
-.report s{color:#ff8a8a;text-decoration:none;font-variant-numeric:tabular-nums}
+.report s{color:#d5e0f2;text-decoration:none;font-variant-numeric:tabular-nums}
 .report em{font-style:normal;color:var(--muted)}
 .report b{color:var(--muted);font-variant-numeric:tabular-nums;min-width:52px;text-align:end;transition:color .4s}
 .report div.fixed b{color:var(--green)}
